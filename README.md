@@ -11,7 +11,7 @@
 ![](https://img.shields.io/badge/性格-开朗-FFA500) 
 ![](https://img.shields.io/badge/爱好-二次元-FF9FF3)
 
-![头像](image/头像.jpg)
+![智乃酱](image/智乃酱.jpg)
 
 [![喝茶时间][内容]][链接]
 ![表情包](image/表情包.jpeg)
